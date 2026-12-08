@@ -1,0 +1,8 @@
+condition,n,first,second,equal
+still,11,3,6,2
+backward_accelerating,11,5,4,2
+backward_decelerating,11,4,5,2
+backward_constant,11,4,2,5
+forward_accelerating,11,1,4,6
+forward_decelerating,11,3,4,4
+forward_constant,11,3,6,2

@@ -1,0 +1,8 @@
+condition,mean_pairwise_score,comparisons_with_data,times_chosen_faster,times_other_chosen,times_equal,descriptive_rank
+still,0.0530,6,48,41,43,1
+backward_accelerating,0.0455,6,50,44,38,2
+forward_constant,0.0000,6,45,45,42,3
+forward_accelerating,-0.0076,6,52,53,27,4
+backward_constant,-0.0152,6,49,51,32,5
+backward_decelerating,-0.0379,6,44,49,39,6
+forward_decelerating,-0.0379,6,44,49,39,7

@@ -1,0 +1,35 @@
+{
+  "name": "faster-progress-bars-study2",
+  "version": "3.0.0",
+  "private": true,
+  "description": "Reconstruction-based replication instrument for Study 2 (ribbed progress bars) of Harrison, Yeo & Hudson (CHI 2010).",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "lab": "npm run build && vite preview --port 4173 --strictPort --open",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "synthetic": "vite-node scripts/make-synthetic-export.ts",
+    "test:analysis": "python3 -m unittest discover -s analysis -p 'test_*.py' -v",
+    "e2e:remote": "node scripts/e2e-remote.mjs",
+    "e2e:lab": "node scripts/e2e-lab.mjs",
+    "check:secrets": "node scripts/check-secrets.mjs"
+  },
+  "engines": {
+    "node": ">=22.12"
+  },
+  "devDependencies": {
+    "@types/node": "22.15.3",
+    "fake-indexeddb": "6.0.1",
+    "playwright-core": "1.52.0",
+    "typescript": "5.8.3",
+    "vite": "6.3.5",
+    "vite-node": "3.2.4",
+    "vitest": "3.2.4"
+  },
+  "dependencies": {
+    "@netlify/blobs": "11.1.7"
+  }
+}

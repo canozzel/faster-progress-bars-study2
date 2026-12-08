@@ -1,0 +1,155 @@
+{
+  "config_version": "study2-config-1.2.0-in-person",
+  "study_id": "harrison2010-study2-reconstruction",
+  "study_title": "Reconstruction-based replication of Harrison, Yeo & Hudson (2010), Study 2: ribbed progress bars",
+  "administration": "in_person",
+  "in_person": {
+    "_note": "In-person sessions on the researchers' laptop (supervisor's instruction, 23 Nov 2026). The app runs locally without a server; data stay in this laptop's browser storage until the researcher exports them. Written consent is taken on paper before a session starts. The laptop screen is calibrated once by the researcher (card or ruler) and the same calibration is used for every session; it must be redone if the screen, scaling or browser zoom changes.",
+    "consent": "paper_signed_before_session",
+    "require_final_materials_for": [
+      "pilot",
+      "main"
+    ]
+  },
+  "timing": {
+    "bar_duration_ms": 5000,
+    "inter_bar_interval_ms": 0,
+    "pre_trial_delay_ms": 1000,
+    "velocity_profile": "linear_in_time"
+  },
+  "practice": {
+    "trial_count": 2,
+    "pair_source": "seeded_random_ordered_pairs_from_the_49"
+  },
+  "conditions": [
+    {
+      "id": "still",
+      "code": 1,
+      "label": "Still (no velocity)",
+      "v0_mm_s": 0,
+      "v1_mm_s": 0
+    },
+    {
+      "id": "backward_accelerating",
+      "code": 2,
+      "label": "Backwards Accel.",
+      "v0_mm_s": -7.8,
+      "v1_mm_s": -31.3
+    },
+    {
+      "id": "backward_decelerating",
+      "code": 3,
+      "label": "Backwards Decel.",
+      "v0_mm_s": -31.3,
+      "v1_mm_s": -7.8
+    },
+    {
+      "id": "backward_constant",
+      "code": 4,
+      "label": "Backwards Const.",
+      "v0_mm_s": -15.6,
+      "v1_mm_s": -15.6
+    },
+    {
+      "id": "forward_accelerating",
+      "code": 5,
+      "label": "Forwards Accel.",
+      "v0_mm_s": 7.8,
+      "v1_mm_s": 31.3
+    },
+    {
+      "id": "forward_decelerating",
+      "code": 6,
+      "label": "Forwards Decel.",
+      "v0_mm_s": 31.3,
+      "v1_mm_s": 7.8
+    },
+    {
+      "id": "forward_constant",
+      "code": 7,
+      "label": "Forwards Const.",
+      "v0_mm_s": 15.6,
+      "v1_mm_s": 15.6
+    }
+  ],
+  "scale": {
+    "original_px_per_mm": 4.345047923322684,
+    "original_px_per_mm_derivation": "136 / 31.3. Paper p.1547: Backwards Accel. gives a relative velocity of 264 px/s near the end; fill = 128 px/s, so 31.3 mm/s corresponds to 136 original px/s.",
+    "fill_travel_opx": 640,
+    "mode": "physical_calibrated",
+    "uncalibrated_fallback": "css_one_to_one",
+    "require_calibration_for_main": true
+  },
+  "remote": {
+    "_note": "Remote (unsupervised) participation. Calibration: participant matches an on-screen rectangle to an ID-1 card (ISO/IEC 7810, 85.60 x 53.98 mm) twice (a third time if the two settings differ by more than card_tolerance_rel), or measures a 400-CSS-px bar with a ruler.",
+    "card_width_mm": 85.6,
+    "card_height_mm": 53.98,
+    "card_repeats": 2,
+    "card_max_repeats": 3,
+    "card_tolerance_rel": 0.03,
+    "plausible_css_px_per_mm": [
+      2.5,
+      9.0
+    ],
+    "ruler_reference_css_px": 400,
+    "allow_skip_calibration": false
+  },
+  "geometry_opx": {
+    "track_width": 640,
+    "track_height": 49,
+    "border_width": 1,
+    "panel_width": 770,
+    "panel_height": 412,
+    "label_x": 20,
+    "bar_x": 100,
+    "label_first_y": 12,
+    "bar_first_y": 49,
+    "label_second_y": 162,
+    "bar_second_y": 199,
+    "replay_y": 305,
+    "replay_width": 95,
+    "button_height": 21,
+    "responses_y": 372,
+    "response_width": 196,
+    "response_gap": 5,
+    "label_font_px": 19,
+    "button_font_px": 12
+  },
+  "appearance": {
+    "ribbing_profile": "triangle",
+    "ribbing_wavelength_opx": 100,
+    "ribbing_light_peak_offset_opx": 25,
+    "ribbing_light_color": "#87C2FF",
+    "ribbing_dark_color": "#0268CC",
+    "track_empty_color": "#FFFFFF",
+    "border_color": "#000000",
+    "completed_bar_style": "solid_green",
+    "completed_fill_color": "#00FF00",
+    "background_color": "#EEEEEE",
+    "text_color": "#000000",
+    "show_running_label": true,
+    "hide_trial_counter_during_presentation": true
+  },
+  "timing_diagnostics": {
+    "_note": "Thresholds are NOT validated standards. They are reconstruction choices to be evaluated in the pilot and frozen before main data collection.",
+    "max_frame_interval_ms_invalidates": 100,
+    "long_frame_factor": 1.5,
+    "duration_overrun_flag_ms": 50,
+    "invalidate_on_duration_overrun": false,
+    "invalidate_on_visibility_hidden": true,
+    "invalidate_on_window_blur": true,
+    "invalidate_on_resize": true,
+    "invalidate_on_dpr_change": true
+  },
+  "session": {
+    "fullscreen_on_start": true,
+    "allow_replay": true
+  },
+  "exclusion_rule": {
+    "_note": "Applied only in analysis (analysis/analysis_plan.json mirrors this). Responses such as frequent 'equal' choices are never an exclusion criterion.",
+    "include_session_statuses": [
+      "completed"
+    ],
+    "max_interrupted_attempts_per_session": null
+  }
+}

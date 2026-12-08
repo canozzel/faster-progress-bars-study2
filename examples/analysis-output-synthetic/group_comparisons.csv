@@ -1,0 +1,6 @@
+name,family,n_responses,pooled_score_g1_over_g2,participants_n,participants_g1_faster,participants_g2_faster,participants_tied,p_participant_sign,p_original_style_pooled,p_participant_sign_holm
+backward vs still,direction,66,-0.0909,11,4,5,2,1.0000,0.4408,1.0000
+backward vs forward,direction,198,0.0253,11,5,5,1,1.0000,0.7381,1.0000
+accelerating vs still,velocity_change,44,-0.0227,11,5,4,2,1.0000,1.0000,1.0000
+decelerating vs still,velocity_change,44,-0.0455,11,5,4,2,1.0000,0.8555,1.0000
+decelerating vs constant,velocity_change,88,-0.1023,11,2,7,2,0.1797,0.2892,0.5391

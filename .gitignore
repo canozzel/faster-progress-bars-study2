@@ -1,0 +1,24 @@
+node_modules/
+dist/
+analysis/__pycache__/
+analysis/output/
+*.log
+.DS_Store
+.env
+.env.local
+.env.*.local
+.local-data/
+.netlify/
+e2e-remote-output*/
+# test outputs and local tooling
+e2e-output/
+analysis/output*/
+!analysis/output-synthetic/.gitkeep
+__pycache__/
+# real participant data must never be committed
+study2_main_*.zip
+study2_main_*/
+study2_pilot_*.zip
+study2_analysis/
+# figures extracted from the copyrighted paper (not redistributed)
+docs/img/paper-figure*-extracted.png

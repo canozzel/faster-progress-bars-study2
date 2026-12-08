@@ -1,0 +1,40 @@
+{
+  "plan_version": "analysis-plan-1.0.0",
+  "status": "DRAFT - review, then freeze (set status to FROZEN and record the date) BEFORE main data collection",
+
+  "mode": "main",
+  "include_session_statuses": ["completed"],
+  "max_interrupted_attempts_per_session": null,
+  "exclude_participant_ids": [],
+  "_exclusion_note": "Responses (e.g. many 'equal' answers or self-comparison answers) are never used to exclude participants.",
+
+  "condition_order": [
+    "still",
+    "backward_accelerating",
+    "backward_decelerating",
+    "backward_constant",
+    "forward_accelerating",
+    "forward_decelerating",
+    "forward_constant"
+  ],
+
+  "alpha": 0.05,
+  "multiple_comparison_correction": "holm",
+
+  "participant_level_sign_test": {
+    "enabled": true,
+    "require_both_orders": true,
+    "_note": "Unit of analysis = participant. Each participant's responses to one comparison (both presentation orders) are averaged to one score in [-1, 1]; the exact two-sided sign test counts participants with score > 0 vs < 0; participants with score 0 (ties) are dropped from the test but reported."
+  },
+
+  "group_comparisons": [
+    { "name": "backward vs still",          "family": "direction", "g1": ["backward_accelerating", "backward_decelerating", "backward_constant"], "g2": ["still"] },
+    { "name": "backward vs forward",        "family": "direction", "g1": ["backward_accelerating", "backward_decelerating", "backward_constant"], "g2": ["forward_accelerating", "forward_decelerating", "forward_constant"] },
+    { "name": "accelerating vs still",      "family": "velocity_change", "g1": ["backward_accelerating", "forward_accelerating"], "g2": ["still"] },
+    { "name": "decelerating vs still",      "family": "velocity_change", "g1": ["backward_decelerating", "forward_decelerating"], "g2": ["still"] },
+    { "name": "decelerating vs constant",   "family": "velocity_change", "g1": ["backward_decelerating", "forward_decelerating"], "g2": ["backward_constant", "forward_constant"] }
+  ],
+
+  "report_original_style_pooled_sign_test": true,
+  "_original_style_note": "Reproduces the paper's apparent approach (response-level two-sided sign test, ties dropped). Responses from the same participant are NOT independent, so these p-values are reported for comparison with the original only and must not be used as the primary inference."
+}

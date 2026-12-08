@@ -1,0 +1,8 @@
+row_over_column,still,backward_accelerating,backward_decelerating,backward_constant,forward_accelerating,forward_decelerating,forward_constant
+still,,0.0455,0.1818,0.0455,0.0000,-0.0909,0.1364
+backward_accelerating,-0.0455,,-0.0909,0.0455,0.2273,0.0909,0.0455
+backward_decelerating,-0.1818,0.0909,,-0.0909,0.0909,0.0455,-0.1818
+backward_constant,-0.0455,-0.0455,0.0909,,0.0000,0.0000,-0.0909
+forward_accelerating,0.0000,-0.2273,-0.0909,0.0000,,0.0455,0.2273
+forward_decelerating,0.0909,-0.0909,-0.0455,0.0000,-0.0455,,-0.1364
+forward_constant,-0.1364,-0.0455,0.1818,0.0909,-0.2273,0.1364,
